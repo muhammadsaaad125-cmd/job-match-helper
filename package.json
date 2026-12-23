@@ -1,0 +1,9 @@
+{
+  "name": "job-match-helper",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Compare a CV with a job advert, find missing skills and start a cover letter",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
